@@ -1,0 +1,76 @@
+{
+  "packs": [
+    {
+      "id": "lunch",
+      "name": "점심꽁",
+      "version": 1,
+      "baseUrl": "https://raw.githubusercontent.com/yoyokr85/ttaryeokong/main/packs/lunch/",
+      "files": [
+        "lunch_00.mp3","lunch_01.mp3","lunch_02.mp3","lunch_03.mp3","lunch_04.mp3",
+        "lunch_05.mp3","lunch_06.mp3","lunch_07.mp3","lunch_08.mp3","lunch_09.mp3",
+        "lunch_10.mp3","lunch_11.mp3","lunch_12.mp3","lunch_13.mp3","lunch_14.mp3",
+        "lunch_15.mp3","lunch_16.mp3","lunch_17.mp3","lunch_18.mp3","lunch_19.mp3",
+        "lunch_20.mp3","lunch_21.mp3","lunch_22.mp3","lunch_23.mp3","lunch_24.mp3",
+        "lunch_25.mp3","lunch_26.mp3","lunch_27.mp3","lunch_28.mp3","lunch_29.mp3",
+        "lunch_30.mp3","lunch_31.mp3","lunch_32.mp3","lunch_33.mp3","lunch_34.mp3",
+        "lunch_35.mp3","lunch_36.mp3","lunch_37.mp3","lunch_38.mp3","lunch_39.mp3",
+        "lunch_40.mp3","lunch_41.mp3","lunch_42.mp3","lunch_43.mp3","lunch_44.mp3",
+        "lunch_45.mp3","lunch_46.mp3","lunch_47.mp3","lunch_48.mp3","lunch_49.mp3",
+        "lunch_50.mp3","lunch_51.mp3","lunch_52.mp3","lunch_53.mp3","lunch_54.mp3",
+        "lunch_55.mp3","lunch_56.mp3","lunch_57.mp3","lunch_58.mp3","lunch_59.mp3",
+        "lunch_60.mp3","lunch_61.mp3","lunch_62.mp3","lunch_63.mp3","lunch_64.mp3",
+        "lunch_65.mp3","lunch_66.mp3","lunch_67.mp3","lunch_68.mp3","lunch_69.mp3",
+        "lunch_70.mp3","lunch_71.mp3","lunch_72.mp3","lunch_73.mp3","lunch_74.mp3",
+        "lunch_75.mp3","lunch_76.mp3","lunch_77.mp3","lunch_78.mp3","lunch_79.mp3",
+        "lunch_80.mp3","lunch_81.mp3","lunch_82.mp3","lunch_83.mp3","lunch_84.mp3",
+        "lunch_85.mp3","lunch_86.mp3","lunch_87.mp3","lunch_88.mp3","lunch_89.mp3",
+        "lunch_90.mp3","lunch_91.mp3","lunch_92.mp3","lunch_93.mp3","lunch_94.mp3",
+        "lunch_95.mp3","lunch_96.mp3","lunch_97.mp3","lunch_98.mp3","lunch_99.mp3"
+      ]
+    },
+    {
+      "id": "exam",
+      "name": "수험생",
+      "version": 1,
+      "baseUrl": "https://raw.githubusercontent.com/yoyokr85/ttaryeokong/main/packs/exam/",
+      "files": [
+        "exam_01.mp3",
+        "exam_02.mp3",
+        "exam_03.mp3"
+      ]
+    },
+    {
+      "id": "buddha",
+      "name": "불교",
+      "version": 1,
+      "baseUrl": "https://raw.githubusercontent.com/yoyokr85/ttaryeokong/main/packs/buddha/",
+      "files": [
+        "buddha_01.mp3",
+        "buddha_02.mp3",
+        "buddha_03.mp3"
+      ]
+    },
+    {
+      "id": "christian",
+      "name": "기독교",
+      "version": 1,
+      "baseUrl": "https://raw.githubusercontent.com/yoyokr85/ttaryeokong/main/packs/christian/",
+      "files": [
+        "christian_01.mp3",
+        "christian_02.mp3",
+        "christian_03.mp3"
+      ]
+    },
+    {
+      "id": "mom",
+      "name": "육아맘",
+      "version": 1,
+      "baseUrl": "https://raw.githubusercontent.com/yoyokr85/ttaryeokong/main/packs/mom/",
+      "files": [
+        "mom_01.mp3",
+        "mom_02.mp3",
+        "mom_03.mp3"
+      ]
+    }
+  ]
+}
